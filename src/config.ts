@@ -162,6 +162,55 @@ const PREMIER_LEAGUE_CLUB_LOGOS: Record<string, string> = {
   'Tottenham Hotspur': '/logos_equipos/premier-league/tottenham-hotspur.svg',
 }
 
+// Escudos del paquete proporcionado en public/logos_equipos/LaLiga.
+const LALIGA_CLUB_LOGOS: Record<string, string> = {
+  'Athletic Club': '/logos_equipos/LaLiga/athletic-club.svg',
+  'Athletic Bilbao': '/logos_equipos/LaLiga/athletic-club.svg',
+  'Athletic Club Bilbao': '/logos_equipos/LaLiga/athletic-club.svg',
+  'Atlético de Madrid': '/logos_equipos/LaLiga/atletico-madrid.svg',
+  'Atletico Madrid': '/logos_equipos/LaLiga/atletico-madrid.svg',
+  'Atlético Madrid': '/logos_equipos/LaLiga/atletico-madrid.svg',
+  'Atl. Madrid': '/logos_equipos/LaLiga/atletico-madrid.svg',
+  'Celta de Vigo': '/logos_equipos/LaLiga/celta-vigo.svg',
+  'Celta Vigo': '/logos_equipos/LaLiga/celta-vigo.svg',
+  'Deportivo Alavés': '/logos_equipos/LaLiga/alaves.svg',
+  'Deportivo Alaves': '/logos_equipos/LaLiga/alaves.svg',
+  Alavés: '/logos_equipos/LaLiga/alaves.svg',
+  Alaves: '/logos_equipos/LaLiga/alaves.svg',
+  'Deportivo La Coruña': '/logos_equipos/LaLiga/deportivo-la-coruna.svg',
+  'Deportivo La Coruna': '/logos_equipos/LaLiga/deportivo-la-coruna.svg',
+  'Elche CF': '/logos_equipos/LaLiga/elche.svg',
+  Elche: '/logos_equipos/LaLiga/elche.svg',
+  'FC Barcelona': '/logos_equipos/LaLiga/barcelona.svg',
+  Barcelona: '/logos_equipos/LaLiga/barcelona.svg',
+  'Getafe CF': '/logos_equipos/LaLiga/getafe.svg',
+  'Getafe C.F': '/logos_equipos/LaLiga/getafe.svg',
+  Getafe: '/logos_equipos/LaLiga/getafe.svg',
+  'Levante UD': '/logos_equipos/LaLiga/levante.svg',
+  Levante: '/logos_equipos/LaLiga/levante.svg',
+  'Málaga CF': '/logos_equipos/LaLiga/malaga.svg',
+  'Malaga CF': '/logos_equipos/LaLiga/malaga.svg',
+  Málaga: '/logos_equipos/LaLiga/malaga.svg',
+  Osasuna: '/logos_equipos/LaLiga/osasuna.svg',
+  'CA Osasuna': '/logos_equipos/LaLiga/osasuna.svg',
+  'RCD Espanyol': '/logos_equipos/LaLiga/espanyol.svg',
+  'RCD Espanyol Barcelona': '/logos_equipos/LaLiga/espanyol.svg',
+  Espanyol: '/logos_equipos/LaLiga/espanyol.svg',
+  'Racing de Santander': '/logos_equipos/LaLiga/racing-santander.svg',
+  'Racing Santander': '/logos_equipos/LaLiga/racing-santander.svg',
+  'Rayo Vallecano': '/logos_equipos/LaLiga/rayo-vallecano.svg',
+  'Real Betis': '/logos_equipos/LaLiga/real-betis.svg',
+  'Real Betis Balompié': '/logos_equipos/LaLiga/real-betis.svg',
+  'Real Madrid': '/logos_equipos/LaLiga/real-madrid.svg',
+  'Real Sociedad': '/logos_equipos/LaLiga/real-sociedad.svg',
+  'Sevilla FC': '/logos_equipos/LaLiga/sevilla.svg',
+  Sevilla: '/logos_equipos/LaLiga/sevilla.svg',
+  'Valencia CF': '/logos_equipos/LaLiga/valencia.svg',
+  Valencia: '/logos_equipos/LaLiga/valencia.svg',
+  'Villarreal CF': '/logos_equipos/LaLiga/villarreal.svg',
+  Villarreal: '/logos_equipos/LaLiga/villarreal.svg',
+}
+
 const LIGA_MX_TEAM_DISPLAY_NAMES = [
   'América',
   'Atlas',
@@ -262,12 +311,37 @@ const PREMIER_LEAGUE_TEAM_DISPLAY_NAMES = [
   'Tottenham Hotspur',
 ]
 
+// Equipos incluidos en el paquete de logos de LaLiga proporcionado por el usuario.
+const LALIGA_TEAM_DISPLAY_NAMES = [
+  'Athletic Club',
+  'Atlético de Madrid',
+  'Celta de Vigo',
+  'Deportivo Alavés',
+  'Deportivo La Coruña',
+  'Elche CF',
+  'FC Barcelona',
+  'Getafe CF',
+  'Levante UD',
+  'Málaga CF',
+  'Osasuna',
+  'Racing de Santander',
+  'Rayo Vallecano',
+  'RCD Espanyol',
+  'Real Betis',
+  'Real Madrid',
+  'Real Sociedad',
+  'Sevilla FC',
+  'Valencia CF',
+  'Villarreal CF',
+]
+
 export const TEAM_LOGOS: Record<string, string> = {
   ...COUNTRY_LOGOS,
   ...CLUB_LOGOS,
   ...EXPANSION_CLUB_LOGOS,
   ...MLS_CLUB_LOGOS,
   ...PREMIER_LEAGUE_CLUB_LOGOS,
+  ...LALIGA_CLUB_LOGOS,
 }
 
 export function getTeamLogoSource(teamName: string) {
@@ -294,4 +368,5 @@ export const LIGA_MX_TEAM_NAMES = LIGA_MX_TEAM_DISPLAY_NAMES
 export const EXPANSION_TEAM_NAMES = EXPANSION_TEAM_DISPLAY_NAMES
 export const MLS_TEAM_NAMES = MLS_TEAM_DISPLAY_NAMES
 export const PREMIER_LEAGUE_TEAM_NAMES = PREMIER_LEAGUE_TEAM_DISPLAY_NAMES
+export const LALIGA_TEAM_NAMES = LALIGA_TEAM_DISPLAY_NAMES
 export const INTERNATIONAL_TEAM_NAMES = Object.keys(COUNTRY_LOGOS)

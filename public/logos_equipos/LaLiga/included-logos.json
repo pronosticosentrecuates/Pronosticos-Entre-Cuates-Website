@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "athletic-club-bilbao",
+    "name": "Athletic Club Bilbao",
+    "filename": "athletic-club.svg",
+    "sha256": "e0063c7b4c9b55a8223f19b7b6f152482f53cd33b858c8c1f093c2971ba9426f"
+  },
+  {
+    "slug": "atletico-madrid",
+    "name": "Atletico Madrid",
+    "filename": "atletico-madrid.svg",
+    "sha256": "05c1312a7950f1718344301a68c85a64ad5be60dce20aaf0352b9bb8a4c73310"
+  },
+  {
+    "slug": "celta-vigo",
+    "name": "Celta Vigo",
+    "filename": "celta-vigo.svg",
+    "sha256": "5966d2a5e63bd91b2bdf6a790068b8d2577dbdafa85ad19e7f2bf501b3bf27d0"
+  },
+  {
+    "slug": "deportivo-alaves",
+    "name": "Deportivo Alaves",
+    "filename": "alaves.svg",
+    "sha256": "73ecbbfc73d1fff4b016a7aa7ec486d0c2f508580eb00fef1875f8cfa306df4b"
+  },
+  {
+    "slug": "elche-cf",
+    "name": "Elche CF",
+    "filename": "elche.svg",
+    "sha256": "2cb77bf1d5fa75c97e2961c68fea7b537ec32d6c77e4e6b81aed8948fcccb67e"
+  },
+  {
+    "slug": "fc-barcelona",
+    "name": "FC Barcelona",
+    "filename": "barcelona.svg",
+    "sha256": "7dc11550446e5145f767a8bb229a77bf2c5fd03ca4ef399204010e49d000c0ca"
+  },
+  {
+    "slug": "getafe-cf",
+    "name": "Getafe C.F",
+    "filename": "getafe.svg",
+    "sha256": "f4d3cc2f4fa18863d00c1a0f2c2c17076896fef769b06a9473f71a3a7481ac6e"
+  },
+  {
+    "slug": "levante-ud",
+    "name": "Levante UD",
+    "filename": "levante.svg",
+    "sha256": "336f1590c5457d5bbeaf8c6e5553e98535a4142f4e4229e6739d5002470c897e"
+  },
+  {
+    "slug": "osasuna",
+    "name": "Osasuna",
+    "filename": "osasuna.svg",
+    "sha256": "19fd1918093adff3922148d3bd8c8d81cb5e31bae11a76f1e753c7339acb19db"
+  },
+  {
+    "slug": "rcd-espanyol-barcelona",
+    "name": "RCD Espanyol Barcelona",
+    "filename": "espanyol.svg",
+    "sha256": "086fb5b869b0eed41c2f50db28e3f49d4b7b4055a2b702131c63216ad1851fc2"
+  },
+  {
+    "slug": "racing-santander",
+    "name": "Racing Santander",
+    "filename": "racing-santander.svg",
+    "sha256": "868c951f269aa4fd49758d25ae380fd9ebaf57b9d83807e0d0f3d8bc239649a5"
+  },
+  {
+    "slug": "rayo-vallecano",
+    "name": "Rayo Vallecano",
+    "filename": "rayo-vallecano.svg",
+    "sha256": "0c0e0b1cc6664a91f9ba82c6120365a2fe153797177d648e6b04ee4a34a01444"
+  },
+  {
+    "slug": "real-betis-balompie",
+    "name": "Real Betis Balompié",
+    "filename": "real-betis.svg",
+    "sha256": "a8c44205ec0591c26cfb15ae2ecc02acd1ca38833913c8527b14ce70432305cb"
+  },
+  {
+    "slug": "real-madrid",
+    "name": "Real Madrid",
+    "filename": "real-madrid.svg",
+    "sha256": "1d315ced3de9e8f33d384481e4d02196fcd751ef115d898add1d43d711f89d54"
+  },
+  {
+    "slug": "real-sociedad",
+    "name": "Real Sociedad",
+    "filename": "real-sociedad.svg",
+    "sha256": "fba08489af491d9acead6906fccf4ced1b83070dbbc80dbaf3f0a149c5dc7509"
+  },
+  {
+    "slug": "sevilla-fc",
+    "name": "Sevilla FC",
+    "filename": "sevilla.svg",
+    "sha256": "a8c46a38b889fa04c7fb1d11787b2be659083a76269ceaf550c7cbf09888c905"
+  },
+  {
+    "slug": "valencia-cf",
+    "name": "Valencia CF",
+    "filename": "valencia.svg",
+    "sha256": "eaee5e4b044659a3c641c2ebd823a08001efd4686f123eeb771bc9751558312e"
+  },
+  {
+    "slug": "villarreal-cf",
+    "name": "Villarreal CF",
+    "filename": "villarreal.svg",
+    "sha256": "b19edc4a5c4071e73c89bfb016c5977a7e3e84734e229cc6d90f554655a115df"
+  },
+  {
+    "slug": "deportivo-la-coruna",
+    "name": "Deportivo La Coruña",
+    "filename": "deportivo-la-coruna.svg",
+    "sha256": "d03781b86f5baf66494268cabb999964803882a1ec6c59e6b322263cb9701a30"
+  },
+  {
+    "slug": "malaga-cf",
+    "name": "Málaga CF",
+    "filename": "malaga.svg",
+    "sha256": "c1aafa49096d0e8bf82af4fd4f439d09479239a288672b85f23523b72086c28c"
+  }
+]
