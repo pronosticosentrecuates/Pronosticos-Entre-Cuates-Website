@@ -833,8 +833,9 @@ body {
   padding: 1px;
 }
 
-/* Los escudos oscuros y monocromos de Premier necesitan contraste en el tema oscuro. */
-img[src^="/logos_equipos/premier-league/"] {
+/* Base clara para los escudos que pierden detalles en el tema oscuro. */
+img[src^="/logos_equipos/premier-league/"],
+img[src="/logos_equipos/brasileirao-serie-a/athletico-paranaense.svg"] {
   background-color: #fff;
   border-radius: 3px;
 }

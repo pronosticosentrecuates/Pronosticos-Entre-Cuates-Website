@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "athletico-paranaense",
+    "name": "Athletico Paranaense",
+    "filename": "athletico-paranaense.svg",
+    "sha256": "c7256bfc6a51476bdfea20d021a988b61e878ad2be67de31402c24cfba290152"
+  },
+  {
+    "slug": "atletico-mineiro",
+    "name": "Atlético Mineiro",
+    "filename": "atletico-mineiro.svg",
+    "sha256": "2bc3ff3699fc58fc83d052f81d9279c53ec4d84149f48f2f942de1e2fd4a6072"
+  },
+  {
+    "slug": "bahia",
+    "name": "Bahia",
+    "filename": "bahia.svg",
+    "sha256": "3a82238b046c36a636930fb331427ed2531a16853872de8f3f832393b389cf41"
+  },
+  {
+    "slug": "botafogo",
+    "name": "Botafogo",
+    "filename": "botafogo.svg",
+    "sha256": "c45e06e5713015d6330b48e23520144f10e6cec5b751c1c8f80a069b6e3ef1e4"
+  },
+  {
+    "slug": "chapecoense",
+    "name": "Chapecoense",
+    "filename": "chapecoense.svg",
+    "sha256": "6c51645c53a16acb1e895274cca28d805e49630346b8f2bef710a1745dfd8fec"
+  },
+  {
+    "slug": "club-de-remo",
+    "name": "Clube de Remo",
+    "filename": "remo.svg",
+    "sha256": "64cf47432ff769519172fc624792f3d615210cbce5c34982c59a1c42312044bd"
+  },
+  {
+    "slug": "corinthians",
+    "name": "Corinthians",
+    "filename": "corinthians.svg",
+    "sha256": "31316768bcadc2cd0f859a5f1d8442996f4002d583ddd50d5ec668639ffe2f17"
+  },
+  {
+    "slug": "coritiba",
+    "name": "Coritiba",
+    "filename": "coritiba.svg",
+    "sha256": "c321e97f46c58db7a4a6f0c9d9823a383697a82cdb5ee1443982e3da7955bded"
+  },
+  {
+    "slug": "cruzeiro",
+    "name": "Cruzeiro",
+    "filename": "cruzeiro.svg",
+    "sha256": "c352d214929404322cc4aa5b139aaac807764f6b8ef0af4037f96dc659e363ea"
+  },
+  {
+    "slug": "flamengo",
+    "name": "Flamengo (CRF)",
+    "filename": "flamengo.svg",
+    "sha256": "abcfa8bfeec2ab9a0245cec7d25b0412051703d265ae0ad31d27ab2c4030bcaa"
+  },
+  {
+    "slug": "fluminense",
+    "name": "Fluminense",
+    "filename": "fluminense.svg",
+    "sha256": "fe19722c9196037aaaec5e8b00edb7dd4deb462bd9d27510fe99fb220c1940ee"
+  },
+  {
+    "slug": "gremio",
+    "name": "Grêmio",
+    "filename": "gremio.svg",
+    "sha256": "96f83d181a556ab4841a4e61b11fc4d25093e09bd3893ded54515acbd779f22d"
+  },
+  {
+    "slug": "mirassol-fc",
+    "name": "Mirassol FC",
+    "filename": "mirassol.svg",
+    "sha256": "377d06b6db85ced6c20170e2e1fe3af283280dc180bdb0ac474e3f2052153db8"
+  },
+  {
+    "slug": "palmeiras",
+    "name": "Palmeiras",
+    "filename": "palmeiras.svg",
+    "sha256": "d93cb361fa837c16b89035d122cf951b757ecc7b9cdf3276882e6528332cabae"
+  },
+  {
+    "slug": "rb-bragantino",
+    "name": "RB Bragantino",
+    "filename": "rb-bragantino.svg",
+    "sha256": "de377d24c09973713a0b1a0e664d4cdc60ac79fe308ea882abf6449555218efb"
+  },
+  {
+    "slug": "sc-internacional",
+    "name": "SC Internacional",
+    "filename": "internacional.svg",
+    "sha256": "610eb2654771bcf85eb2eca3007af7c55538c450950c5e8c89cac95d0776b152"
+  },
+  {
+    "slug": "santos-fc",
+    "name": "Santos FC",
+    "filename": "santos-fc.svg",
+    "sha256": "dae6e320d9a9072dc853445bac4c8b0171d2fe54b14871ae47accd611617aa6d"
+  },
+  {
+    "slug": "sao-paulo",
+    "name": "São Paulo (SPFC)",
+    "filename": "sao-paulo.svg",
+    "sha256": "09d9e6cdc79af0ab9d3d106482194aec12bf7f7721443f111a265319b08ca99b"
+  },
+  {
+    "slug": "vasco-da-gama",
+    "name": "Vasco da Gama",
+    "filename": "vasco-da-gama.svg",
+    "sha256": "b382240faab4fd785d1809cb2806f13605475668860bf524bed25f50ca80d4aa"
+  },
+  {
+    "slug": "vitoria",
+    "name": "Vitória",
+    "filename": "vitoria.svg",
+    "sha256": "6696d7b7de0806f522f621460e98751959ab7cf768df07fa99f9f029c3c989e7"
+  }
+]

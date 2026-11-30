@@ -211,6 +211,44 @@ const LALIGA_CLUB_LOGOS: Record<string, string> = {
   Villarreal: '/logos_equipos/LaLiga/villarreal.svg',
 }
 
+// Escudos del paquete de Brasileirão Série A proporcionado por el usuario.
+const BRASILEIRAO_CLUB_LOGOS: Record<string, string> = {
+  'Athletico Paranaense': '/logos_equipos/brasileirao-serie-a/athletico-paranaense.svg',
+  'Atletico Paranaense': '/logos_equipos/brasileirao-serie-a/athletico-paranaense.svg',
+  'Atlético Mineiro': '/logos_equipos/brasileirao-serie-a/atletico-mineiro.svg',
+  'Atletico Mineiro': '/logos_equipos/brasileirao-serie-a/atletico-mineiro.svg',
+  'Atl. Mineiro': '/logos_equipos/brasileirao-serie-a/atletico-mineiro.svg',
+  Bahia: '/logos_equipos/brasileirao-serie-a/bahia.svg',
+  Botafogo: '/logos_equipos/brasileirao-serie-a/botafogo.svg',
+  'Botafogo RJ': '/logos_equipos/brasileirao-serie-a/botafogo.svg',
+  Chapecoense: '/logos_equipos/brasileirao-serie-a/chapecoense.svg',
+  'Clube de Remo': '/logos_equipos/brasileirao-serie-a/remo.svg',
+  Remo: '/logos_equipos/brasileirao-serie-a/remo.svg',
+  Corinthians: '/logos_equipos/brasileirao-serie-a/corinthians.svg',
+  Coritiba: '/logos_equipos/brasileirao-serie-a/coritiba.svg',
+  Cruzeiro: '/logos_equipos/brasileirao-serie-a/cruzeiro.svg',
+  Flamengo: '/logos_equipos/brasileirao-serie-a/flamengo.svg',
+  'Flamengo (CRF)': '/logos_equipos/brasileirao-serie-a/flamengo.svg',
+  Fluminense: '/logos_equipos/brasileirao-serie-a/fluminense.svg',
+  Grêmio: '/logos_equipos/brasileirao-serie-a/gremio.svg',
+  Gremio: '/logos_equipos/brasileirao-serie-a/gremio.svg',
+  Internacional: '/logos_equipos/brasileirao-serie-a/internacional.svg',
+  'SC Internacional': '/logos_equipos/brasileirao-serie-a/internacional.svg',
+  Mirassol: '/logos_equipos/brasileirao-serie-a/mirassol.svg',
+  'Mirassol FC': '/logos_equipos/brasileirao-serie-a/mirassol.svg',
+  Palmeiras: '/logos_equipos/brasileirao-serie-a/palmeiras.svg',
+  'Red Bull Bragantino': '/logos_equipos/brasileirao-serie-a/rb-bragantino.svg',
+  'RB Bragantino': '/logos_equipos/brasileirao-serie-a/rb-bragantino.svg',
+  // "Santos" se conserva como alias de Santos Laguna en Liga MX.
+  'Santos FC': '/logos_equipos/brasileirao-serie-a/santos-fc.svg',
+  'São Paulo': '/logos_equipos/brasileirao-serie-a/sao-paulo.svg',
+  'Sao Paulo': '/logos_equipos/brasileirao-serie-a/sao-paulo.svg',
+  'São Paulo (SPFC)': '/logos_equipos/brasileirao-serie-a/sao-paulo.svg',
+  'Vasco da Gama': '/logos_equipos/brasileirao-serie-a/vasco-da-gama.svg',
+  Vitória: '/logos_equipos/brasileirao-serie-a/vitoria.svg',
+  Vitoria: '/logos_equipos/brasileirao-serie-a/vitoria.svg',
+}
+
 const LIGA_MX_TEAM_DISPLAY_NAMES = [
   'América',
   'Atlas',
@@ -335,6 +373,29 @@ const LALIGA_TEAM_DISPLAY_NAMES = [
   'Villarreal CF',
 ]
 
+const BRASILEIRAO_TEAM_DISPLAY_NAMES = [
+  'Athletico Paranaense',
+  'Atlético Mineiro',
+  'Bahia',
+  'Botafogo',
+  'Chapecoense',
+  'Clube de Remo',
+  'Corinthians',
+  'Coritiba',
+  'Cruzeiro',
+  'Flamengo',
+  'Fluminense',
+  'Grêmio',
+  'Internacional',
+  'Mirassol',
+  'Palmeiras',
+  'Red Bull Bragantino',
+  'Santos FC',
+  'São Paulo',
+  'Vasco da Gama',
+  'Vitória',
+]
+
 export const TEAM_LOGOS: Record<string, string> = {
   ...COUNTRY_LOGOS,
   ...CLUB_LOGOS,
@@ -342,6 +403,7 @@ export const TEAM_LOGOS: Record<string, string> = {
   ...MLS_CLUB_LOGOS,
   ...PREMIER_LEAGUE_CLUB_LOGOS,
   ...LALIGA_CLUB_LOGOS,
+  ...BRASILEIRAO_CLUB_LOGOS,
 }
 
 export function getTeamLogoSource(teamName: string) {
@@ -369,4 +431,5 @@ export const EXPANSION_TEAM_NAMES = EXPANSION_TEAM_DISPLAY_NAMES
 export const MLS_TEAM_NAMES = MLS_TEAM_DISPLAY_NAMES
 export const PREMIER_LEAGUE_TEAM_NAMES = PREMIER_LEAGUE_TEAM_DISPLAY_NAMES
 export const LALIGA_TEAM_NAMES = LALIGA_TEAM_DISPLAY_NAMES
+export const BRASILEIRAO_TEAM_NAMES = BRASILEIRAO_TEAM_DISPLAY_NAMES
 export const INTERNATIONAL_TEAM_NAMES = Object.keys(COUNTRY_LOGOS)
