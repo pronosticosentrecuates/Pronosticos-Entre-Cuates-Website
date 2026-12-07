@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "1-fc-koln",
+    "name": "1. FC Köln",
+    "filename": "1-fc-koln.svg",
+    "sha256": "9791e87f2216ec36fbc14abb3853f4ee655ba7beacd1bd272bd0489931ee7cd2"
+  },
+  {
+    "slug": "bayer-leverkusen",
+    "name": "Bayer Leverkusen",
+    "filename": "bayer-leverkusen.svg",
+    "sha256": "7d613d959844228f1a60a1edeedc425cdad4b806ebd6340e9fba8cdaf633c3fa"
+  },
+  {
+    "slug": "bayern-munich",
+    "name": "Bayern Munich",
+    "filename": "bayern-munich.svg",
+    "sha256": "3cb916f8d984991a9f2a5cfb1068687b4cf709eba63f4147b5009243d26275ae"
+  },
+  {
+    "slug": "borussia-dortmund",
+    "name": "Borussia Dortmund",
+    "filename": "borussia-dortmund.svg",
+    "sha256": "a96826341bd29089c047a54f79b6e74d845dc4e61f9e57f96b625892b97d584f"
+  },
+  {
+    "slug": "borussia-monchengladbach",
+    "name": "Borussia Mönchengladbach",
+    "filename": "borussia-monchengladbach.svg",
+    "sha256": "3c2fba1c4b7e8ff6f6807a64282cbcf8fcbd5a0eef93236597e5f8e3d21e4ba7"
+  },
+  {
+    "slug": "eintracht-frankfurt",
+    "name": "Eintracht Frankfurt",
+    "filename": "eintracht-frankfurt.svg",
+    "sha256": "52c7eaefc1376cbf7a5f02a2c5175eed74fa3a795638509353fc2cbeee204d64"
+  },
+  {
+    "slug": "fc-augsburg",
+    "name": "FC Augsburg",
+    "filename": "fc-augsburg.svg",
+    "sha256": "a6116a52965044b2f301c97b24c18c190893aecf503e3f3edc34819440468eff"
+  },
+  {
+    "slug": "hamburger-sv",
+    "name": "Hamburger SV (HSV)",
+    "filename": "hamburger-sv.svg",
+    "sha256": "137ab2897436e34eb4b5d0cbe196a8d455f17e082895a48780c5698561f44f37"
+  },
+  {
+    "slug": "mainz-05",
+    "name": "Mainz 05",
+    "filename": "mainz-05.svg",
+    "sha256": "b732d958b9828886de56347dfff1f0b2ddb884bb00c7f4ba9489f18aad735271"
+  },
+  {
+    "slug": "rb-leipzig",
+    "name": "RB Leipzig",
+    "filename": "rb-leipzig.svg",
+    "sha256": "e94b6cdf8c71de6480d222858e1fdc086c9efe36958995e52fbc12bb8da024fb"
+  },
+  {
+    "slug": "sc-freiburg",
+    "name": "SC Freiburg",
+    "filename": "sc-freiburg.svg",
+    "sha256": "6308f0c06bf2d56f12a279f961d8912af20a9874a5a5bc4adc45f80e9141ec3a"
+  },
+  {
+    "slug": "sc-paderborn-07",
+    "name": "SC Paderborn 07",
+    "filename": "sc-paderborn-07.svg",
+    "sha256": "20bd1328506e1c19bf082ee84b5c97ba277ba019a1924fe701e01119ae220404"
+  },
+  {
+    "slug": "sv-elversberg",
+    "name": "SV Elversberg",
+    "filename": "sv-elversberg.svg",
+    "sha256": "3b41bc623ebe09c2debaede02effb3e122f1e41265161e796fecd40fa7e90ff4"
+  },
+  {
+    "slug": "schalke-04",
+    "name": "Schalke 04",
+    "filename": "schalke-04.svg",
+    "sha256": "87d1e9072075fb8e34e05bdd4956e92e6d7ac4bc3cbaaee393853576529080bc"
+  },
+  {
+    "slug": "tsg-hoffenheim",
+    "name": "TSG Hoffenheim",
+    "filename": "tsg-hoffenheim.svg",
+    "sha256": "b4eab1866cf0f27247df5c85cd812fefa022ac7f2dc41cd6c8d7a0649b2412f7"
+  },
+  {
+    "slug": "union-berlin",
+    "name": "Union Berlin",
+    "filename": "union-berlin.svg",
+    "sha256": "fe0d3aaf8b66d25e8c2613df238722f6837b06a8faa7948aed72ae8b07f029e6"
+  },
+  {
+    "slug": "vfb-stuttgart",
+    "name": "VfB Stuttgart",
+    "filename": "vfb-stuttgart.svg",
+    "sha256": "fe3a24911c65807f6ea463eea834efcf3f0453648fd4d93958bc7b5381cb5724"
+  },
+  {
+    "slug": "werder-bremen",
+    "name": "Werder Bremen",
+    "filename": "werder-bremen.svg",
+    "sha256": "03dffebe1431787308b5e6a791c1061bba609902125beedd6acd4e32fc382191"
+  }
+]

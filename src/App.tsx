@@ -21,7 +21,7 @@ import {
   type Modalidad,
   type PickOption,
 } from './data'
-import { APP_CONFIG, ARGENTINA_TEAM_NAMES, BRASILEIRAO_TEAM_NAMES, EXPANSION_TEAM_NAMES, getTeamLogoSource, INTERNATIONAL_TEAM_NAMES, LALIGA_TEAM_NAMES, LIGA_MX_TEAM_NAMES, LIGUE_1_TEAM_NAMES, MLS_TEAM_NAMES, PREMIER_LEAGUE_TEAM_NAMES, SERIE_A_TEAM_NAMES } from './config'
+import { APP_CONFIG, ARGENTINA_TEAM_NAMES, BRASILEIRAO_TEAM_NAMES, BUNDESLIGA_TEAM_NAMES, EXPANSION_TEAM_NAMES, getTeamLogoSource, INTERNATIONAL_TEAM_NAMES, LALIGA_TEAM_NAMES, LIGA_MX_TEAM_NAMES, LIGUE_1_TEAM_NAMES, MLS_TEAM_NAMES, PREMIER_LEAGUE_TEAM_NAMES, SERIE_A_TEAM_NAMES } from './config'
 import {
   deleteJornadaById,
   deleteMatchById,
@@ -77,7 +77,7 @@ type AdminDeleteConfirm = {
   name: string
 } | null
 
-type TeamCatalog = 'liga-mx' | 'expansion' | 'mls' | 'premier-league' | 'laliga' | 'brasileirao' | 'serie-a' | 'liga-argentina' | 'ligue-1' | 'internacional'
+type TeamCatalog = 'liga-mx' | 'expansion' | 'mls' | 'premier-league' | 'laliga' | 'brasileirao' | 'serie-a' | 'liga-argentina' | 'ligue-1' | 'bundesliga' | 'internacional'
 
 type ImportedMatch = Omit<Match, 'id'> & {
   sourceId: string
@@ -99,6 +99,7 @@ type SportsDbEvent = {
 const MODALIDADES: Modalidad[] = ['3 dobles', '5 dobles']
 const QUINIELAS_STORAGE_KEY = 'rrad-quinielas'
 const QUINIELAS_REFRESH_STORAGE_KEY = 'rrad-quinielas-refresh'
+const NAVIGATION_STORAGE_KEY = 'rrad-navigation'
 const LIGA_MX_LEAGUE_ID = '4350'
 const LIGA_MX_DEFAULT_SEASON = '2026-2027'
 const SPORTSDB_KEY = import.meta.env.VITE_THESPORTSDB_KEY || '123'
@@ -342,7 +343,21 @@ function formatPrizeLabel(amount: number | null | undefined, fallback: string) {
   })}`
 }
 
+function readSavedNavigation(): { activeView: AppView; adminTab: AdminTab } {
+  try {
+    const saved = JSON.parse(window.sessionStorage.getItem(NAVIGATION_STORAGE_KEY) ?? 'null')
+    return {
+      activeView: saved?.activeView === 'registro' || saved?.activeView === 'admin' ? saved.activeView : 'home',
+      adminTab: saved?.adminTab === 'create' || saved?.adminTab === 'jornadas' ? saved.adminTab : 'quinielas',
+    }
+  } catch {
+    // Navigation still works if browser storage is unavailable or contains invalid data.
+    return { activeView: 'home', adminTab: 'quinielas' }
+  }
+}
+
 function App() {
+  const [initialNavigation] = useState(readSavedNavigation)
   const [matches, setMatches] = useState<Match[]>([])
   const [adminMatches, setAdminMatches] = useState<Match[]>([])
   const [selecciones, setSelecciones] = useState<MatchSelection[]>([])
@@ -356,7 +371,7 @@ function App() {
   const [dataLoading, setDataLoading] = useState(true)
   const [dataError, setDataError] = useState('')
   const [sending, setSending] = useState(false)
-  const [activeView, setActiveView] = useState<AppView>('home')
+  const [activeView, setActiveView] = useState<AppView>(initialNavigation.activeView)
   const [nombre, setNombre] = useState('')
   const [celular, setCelular] = useState('')
   const [modalidad, setModalidad] = useState<Modalidad>('3 dobles')
@@ -366,7 +381,7 @@ function App() {
   const [adminLoginEmail, setAdminLoginEmail] = useState('')
   const [adminLoginPassword, setAdminLoginPassword] = useState('')
   const [adminLoginError, setAdminLoginError] = useState('')
-  const [adminTab, setAdminTab] = useState<AdminTab>('quinielas')
+  const [adminTab, setAdminTab] = useState<AdminTab>(initialNavigation.adminTab)
   const [adminJornadaFilter, setAdminJornadaFilter] = useState('current')
   const [adminSearch, setAdminSearch] = useState('')
   const [adminStatusFilter, setAdminStatusFilter] = useState<'all' | QuinielaStatus>('all')
@@ -461,6 +476,7 @@ function App() {
     'serie-a': SERIE_A_TEAM_NAMES,
     'liga-argentina': ARGENTINA_TEAM_NAMES,
     'ligue-1': LIGUE_1_TEAM_NAMES,
+    bundesliga: BUNDESLIGA_TEAM_NAMES,
     internacional: INTERNATIONAL_TEAM_NAMES,
   }[teamCatalog]
   const filterTeams = (q: string) => {
@@ -484,6 +500,7 @@ function App() {
       { id: 'serie-a', badge: 'ITA', label: 'Serie A · Italia', detail: `${SERIE_A_TEAM_NAMES.length} equipos` },
       { id: 'liga-argentina', badge: 'ARG', label: 'Liga Argentina', detail: `${ARGENTINA_TEAM_NAMES.length} equipos` },
       { id: 'ligue-1', badge: 'FRA', label: 'Ligue 1', detail: `${LIGUE_1_TEAM_NAMES.length} equipos` },
+      { id: 'bundesliga', badge: 'GER', label: 'Bundesliga', detail: `${BUNDESLIGA_TEAM_NAMES.length} equipos` },
       { id: 'internacional', badge: 'INT', label: 'Internacional', detail: `${INTERNATIONAL_TEAM_NAMES.length} selecciones` },
     ]
     const activeCatalog = catalogOptions.find((option) => option.id === teamCatalog) ?? catalogOptions[0]
@@ -572,6 +589,14 @@ function App() {
   const getJornadaMatches = (jornadaId: number) => {
     return adminMatchSource.filter((match) => match.jornadaId === jornadaId || (!match.jornadaId && jornada?.id === jornadaId))
   }
+
+  useEffect(() => {
+    try {
+      window.sessionStorage.setItem(NAVIGATION_STORAGE_KEY, JSON.stringify({ activeView, adminTab }))
+    } catch {
+      // A storage restriction must not prevent users from changing sections.
+    }
+  }, [activeView, adminTab])
 
   useEffect(() => {
     const timer = window.setInterval(() => setNow(Date.now()), 30000)

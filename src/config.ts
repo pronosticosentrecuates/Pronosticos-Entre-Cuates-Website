@@ -391,6 +391,66 @@ const LIGUE_1_CLUB_LOGOS: Record<string, string> = {
   "ESTAC Troyes": '/logos_equipos/ligue-1/troyes.svg',
 }
 
+// Escudos del paquete proporcionado en public/logos_equipos/bundesliga.
+const BUNDESLIGA_CLUB_LOGOS: Record<string, string> = {
+  "1. FC Köln": '/logos_equipos/bundesliga/1-fc-koln.svg',
+  "FC Köln": '/logos_equipos/bundesliga/1-fc-koln.svg',
+  "FC Koln": '/logos_equipos/bundesliga/1-fc-koln.svg',
+  "Colonia": '/logos_equipos/bundesliga/1-fc-koln.svg',
+  "1. FC Koln": '/logos_equipos/bundesliga/1-fc-koln.svg',
+  "Bayer Leverkusen": '/logos_equipos/bundesliga/bayer-leverkusen.svg',
+  "Leverkusen": '/logos_equipos/bundesliga/bayer-leverkusen.svg',
+  "Bayer 04 Leverkusen": '/logos_equipos/bundesliga/bayer-leverkusen.svg',
+  "Bayern Múnich": '/logos_equipos/bundesliga/bayern-munich.svg',
+  "Bayern Munich": '/logos_equipos/bundesliga/bayern-munich.svg',
+  "Bayern München": '/logos_equipos/bundesliga/bayern-munich.svg',
+  "FC Bayern München": '/logos_equipos/bundesliga/bayern-munich.svg',
+  "Bayern": '/logos_equipos/bundesliga/bayern-munich.svg',
+  "Borussia Dortmund": '/logos_equipos/bundesliga/borussia-dortmund.svg',
+  "Dortmund": '/logos_equipos/bundesliga/borussia-dortmund.svg',
+  "BVB": '/logos_equipos/bundesliga/borussia-dortmund.svg',
+  "Borussia Mönchengladbach": '/logos_equipos/bundesliga/borussia-monchengladbach.svg',
+  "Borussia Monchengladbach": '/logos_equipos/bundesliga/borussia-monchengladbach.svg',
+  "Mönchengladbach": '/logos_equipos/bundesliga/borussia-monchengladbach.svg',
+  "Monchengladbach": '/logos_equipos/bundesliga/borussia-monchengladbach.svg',
+  "Gladbach": '/logos_equipos/bundesliga/borussia-monchengladbach.svg',
+  "Eintracht Frankfurt": '/logos_equipos/bundesliga/eintracht-frankfurt.svg',
+  "Frankfurt": '/logos_equipos/bundesliga/eintracht-frankfurt.svg',
+  "FC Augsburg": '/logos_equipos/bundesliga/fc-augsburg.svg',
+  "Augsburg": '/logos_equipos/bundesliga/fc-augsburg.svg',
+  "Augsburgo": '/logos_equipos/bundesliga/fc-augsburg.svg',
+  "Hamburger SV": '/logos_equipos/bundesliga/hamburger-sv.svg',
+  "Hamburger SV (HSV)": '/logos_equipos/bundesliga/hamburger-sv.svg',
+  "Hamburgo": '/logos_equipos/bundesliga/hamburger-sv.svg',
+  "HSV": '/logos_equipos/bundesliga/hamburger-sv.svg',
+  "Mainz 05": '/logos_equipos/bundesliga/mainz-05.svg',
+  "Mainz": '/logos_equipos/bundesliga/mainz-05.svg',
+  "1. FSV Mainz 05": '/logos_equipos/bundesliga/mainz-05.svg',
+  "RB Leipzig": '/logos_equipos/bundesliga/rb-leipzig.svg',
+  "Leipzig": '/logos_equipos/bundesliga/rb-leipzig.svg',
+  "SC Freiburg": '/logos_equipos/bundesliga/sc-freiburg.svg',
+  "Freiburg": '/logos_equipos/bundesliga/sc-freiburg.svg',
+  "Friburgo": '/logos_equipos/bundesliga/sc-freiburg.svg',
+  "SC Paderborn 07": '/logos_equipos/bundesliga/sc-paderborn-07.svg',
+  "Paderborn": '/logos_equipos/bundesliga/sc-paderborn-07.svg',
+  "Paderborn 07": '/logos_equipos/bundesliga/sc-paderborn-07.svg',
+  "SV Elversberg": '/logos_equipos/bundesliga/sv-elversberg.svg',
+  "Elversberg": '/logos_equipos/bundesliga/sv-elversberg.svg',
+  "Schalke 04": '/logos_equipos/bundesliga/schalke-04.svg',
+  "FC Schalke 04": '/logos_equipos/bundesliga/schalke-04.svg',
+  "Schalke": '/logos_equipos/bundesliga/schalke-04.svg',
+  "TSG Hoffenheim": '/logos_equipos/bundesliga/tsg-hoffenheim.svg',
+  "Hoffenheim": '/logos_equipos/bundesliga/tsg-hoffenheim.svg',
+  "TSG 1899 Hoffenheim": '/logos_equipos/bundesliga/tsg-hoffenheim.svg',
+  "Union Berlin": '/logos_equipos/bundesliga/union-berlin.svg',
+  "Union Berlín": '/logos_equipos/bundesliga/union-berlin.svg',
+  "1. FC Union Berlin": '/logos_equipos/bundesliga/union-berlin.svg',
+  "VfB Stuttgart": '/logos_equipos/bundesliga/vfb-stuttgart.svg',
+  "Stuttgart": '/logos_equipos/bundesliga/vfb-stuttgart.svg',
+  "Werder Bremen": '/logos_equipos/bundesliga/werder-bremen.svg',
+  "SV Werder Bremen": '/logos_equipos/bundesliga/werder-bremen.svg',
+}
+
 const LIGA_MX_TEAM_DISPLAY_NAMES = [
   'América',
   'Atlas',
@@ -615,6 +675,27 @@ const LIGUE_1_TEAM_DISPLAY_NAMES = [
   "Troyes",
 ]
 
+const BUNDESLIGA_TEAM_DISPLAY_NAMES = [
+  "1. FC Köln",
+  "Bayer Leverkusen",
+  "Bayern Múnich",
+  "Borussia Dortmund",
+  "Borussia Mönchengladbach",
+  "Eintracht Frankfurt",
+  "FC Augsburg",
+  "Hamburger SV",
+  "Mainz 05",
+  "RB Leipzig",
+  "SC Freiburg",
+  "SC Paderborn 07",
+  "Schalke 04",
+  "SV Elversberg",
+  "TSG Hoffenheim",
+  "Union Berlin",
+  "VfB Stuttgart",
+  "Werder Bremen",
+]
+
 export const TEAM_LOGOS: Record<string, string> = {
   ...COUNTRY_LOGOS,
   ...CLUB_LOGOS,
@@ -626,6 +707,7 @@ export const TEAM_LOGOS: Record<string, string> = {
   ...SERIE_A_CLUB_LOGOS,
   ...ARGENTINA_CLUB_LOGOS,
   ...LIGUE_1_CLUB_LOGOS,
+  ...BUNDESLIGA_CLUB_LOGOS,
 }
 
 export function getTeamLogoSource(teamName: string) {
@@ -657,4 +739,5 @@ export const BRASILEIRAO_TEAM_NAMES = BRASILEIRAO_TEAM_DISPLAY_NAMES
 export const SERIE_A_TEAM_NAMES = SERIE_A_TEAM_DISPLAY_NAMES
 export const ARGENTINA_TEAM_NAMES = ARGENTINA_TEAM_DISPLAY_NAMES
 export const LIGUE_1_TEAM_NAMES = LIGUE_1_TEAM_DISPLAY_NAMES
+export const BUNDESLIGA_TEAM_NAMES = BUNDESLIGA_TEAM_DISPLAY_NAMES
 export const INTERNATIONAL_TEAM_NAMES = Object.keys(COUNTRY_LOGOS)
