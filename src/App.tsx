@@ -21,7 +21,7 @@ import {
   type Modalidad,
   type PickOption,
 } from './data'
-import { APP_CONFIG, ARGENTINA_TEAM_NAMES, BRASILEIRAO_TEAM_NAMES, EXPANSION_TEAM_NAMES, getTeamLogoSource, INTERNATIONAL_TEAM_NAMES, LALIGA_TEAM_NAMES, LIGA_MX_TEAM_NAMES, MLS_TEAM_NAMES, PREMIER_LEAGUE_TEAM_NAMES, SERIE_A_TEAM_NAMES } from './config'
+import { APP_CONFIG, ARGENTINA_TEAM_NAMES, BRASILEIRAO_TEAM_NAMES, EXPANSION_TEAM_NAMES, getTeamLogoSource, INTERNATIONAL_TEAM_NAMES, LALIGA_TEAM_NAMES, LIGA_MX_TEAM_NAMES, LIGUE_1_TEAM_NAMES, MLS_TEAM_NAMES, PREMIER_LEAGUE_TEAM_NAMES, SERIE_A_TEAM_NAMES } from './config'
 import {
   deleteJornadaById,
   deleteMatchById,
@@ -77,7 +77,7 @@ type AdminDeleteConfirm = {
   name: string
 } | null
 
-type TeamCatalog = 'liga-mx' | 'expansion' | 'mls' | 'premier-league' | 'laliga' | 'brasileirao' | 'serie-a' | 'liga-argentina' | 'internacional'
+type TeamCatalog = 'liga-mx' | 'expansion' | 'mls' | 'premier-league' | 'laliga' | 'brasileirao' | 'serie-a' | 'liga-argentina' | 'ligue-1' | 'internacional'
 
 type ImportedMatch = Omit<Match, 'id'> & {
   sourceId: string
@@ -460,6 +460,7 @@ function App() {
     brasileirao: BRASILEIRAO_TEAM_NAMES,
     'serie-a': SERIE_A_TEAM_NAMES,
     'liga-argentina': ARGENTINA_TEAM_NAMES,
+    'ligue-1': LIGUE_1_TEAM_NAMES,
     internacional: INTERNATIONAL_TEAM_NAMES,
   }[teamCatalog]
   const filterTeams = (q: string) => {
@@ -482,6 +483,7 @@ function App() {
       { id: 'brasileirao', badge: 'BR', label: 'Brasileirão Série A', detail: `${BRASILEIRAO_TEAM_NAMES.length} equipos` },
       { id: 'serie-a', badge: 'ITA', label: 'Serie A · Italia', detail: `${SERIE_A_TEAM_NAMES.length} equipos` },
       { id: 'liga-argentina', badge: 'ARG', label: 'Liga Argentina', detail: `${ARGENTINA_TEAM_NAMES.length} equipos` },
+      { id: 'ligue-1', badge: 'FRA', label: 'Ligue 1', detail: `${LIGUE_1_TEAM_NAMES.length} equipos` },
       { id: 'internacional', badge: 'INT', label: 'Internacional', detail: `${INTERNATIONAL_TEAM_NAMES.length} selecciones` },
     ]
     const activeCatalog = catalogOptions.find((option) => option.id === teamCatalog) ?? catalogOptions[0]

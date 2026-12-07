@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "aj-auxerre",
+    "name": "AJ Auxerre",
+    "filename": "auxerre.svg",
+    "sha256": "bc43d5cd74396f3e25996218da9d1baaaa4a2509c135e96f9330e919bfafba31"
+  },
+  {
+    "slug": "as-monaco",
+    "name": "AS Monaco",
+    "filename": "monaco.svg",
+    "sha256": "047731fa65d515253733aa1034b8b58fdd50160eb089c55efacac95326be4bf7"
+  },
+  {
+    "slug": "angers-sco",
+    "name": "Angers SCO",
+    "filename": "angers.svg",
+    "sha256": "cdd957df633ae4eae5f38794aefc068a6e1c30dd1daba657ef09c0392de93bce"
+  },
+  {
+    "slug": "fc-lorient",
+    "name": "FC Lorient",
+    "filename": "lorient.svg",
+    "sha256": "345e0909781623cf4d821cedb780fc58ae28c4be4903c93c978ef79215733b5f"
+  },
+  {
+    "slug": "losc-lille",
+    "name": "LOSC Lille",
+    "filename": "lille.svg",
+    "sha256": "9ac80feaf9d0c1f8778b0fb7b2695fd1fbc4f430a508998db6131eebdc3c7a35"
+  },
+  {
+    "slug": "le-havre-ac",
+    "name": "Le Havre AC",
+    "filename": "le-havre.svg",
+    "sha256": "73491dc1b72d22c8a76ddc5d406c673fc4d1c1e6e72bca6d1b6640fa9a222bab"
+  },
+  {
+    "slug": "le-mans-fc",
+    "name": "Le Mans FC",
+    "filename": "le-mans.svg",
+    "sha256": "05035409a76bb5418c35dfb75b7dfbb5506f9c3755c5a83a0c40b11d6c270d53"
+  },
+  {
+    "slug": "ogc-nice",
+    "name": "OGC Nice",
+    "filename": "nice.svg",
+    "sha256": "80a72275d30764341a8e359e4d02fd5e3b509ce2ea175422d915a2f1151af582"
+  },
+  {
+    "slug": "olympique-lyonnais",
+    "name": "Olympique Lyonnais (Lyon)",
+    "filename": "lyon.svg",
+    "sha256": "3e18898582de7a20844e4dc28376f7050b3a23f82a5ee2ea5dfb398eb3d0e112"
+  },
+  {
+    "slug": "olympique-de-marseille-om",
+    "name": "Olympique de Marseille (OM)",
+    "filename": "marseille.svg",
+    "sha256": "6ca6ba0df2736cabac2830603b8bfbb34bae5cc7097068cf4fe79785cab74df5"
+  },
+  {
+    "slug": "paris-fc",
+    "name": "Paris FC",
+    "filename": "paris-fc.svg",
+    "sha256": "44af6600b15045fb5d9335b1efc93b25f6d38d6332ad7ea738c64d27cc8428f5"
+  },
+  {
+    "slug": "paris-saint-germain-psg",
+    "name": "Paris Saint-Germain (PSG)",
+    "filename": "paris-saint-germain.svg",
+    "sha256": "10ede3762e3db355f6cf18c2e8db4607aace1a652a4aadabfcd1d2b255a56311"
+  },
+  {
+    "slug": "rc-lens",
+    "name": "RC Lens",
+    "filename": "lens.svg",
+    "sha256": "63fbf2694d53a08bd47eed55ec588a47eda82ca2516a1083fc39ee2cc72481ab"
+  },
+  {
+    "slug": "rc-strasbourg-alsace",
+    "name": "RC Strasbourg Alsace",
+    "filename": "strasbourg.svg",
+    "sha256": "3453a77af34cf788bb3cefa0a59715a3694c2b05ff488e9077ae20e4cf0a7015"
+  },
+  {
+    "slug": "stade-brestois-29",
+    "name": "Stade Brestois 29 (Brest)",
+    "filename": "brest.svg",
+    "sha256": "ec2d51d09e63b56a776d7a012e5bd242d00ff310eb70f55eb0f0e344eb104e5e"
+  },
+  {
+    "slug": "stade-rennais",
+    "name": "Stade Rennais (Rennes)",
+    "filename": "rennes.svg",
+    "sha256": "341e7c2567505d2231bd0a01ec3b5cc7dabc942a3e961761c739a70a5c14156b"
+  },
+  {
+    "slug": "toulouse-fc",
+    "name": "Toulouse FC",
+    "filename": "toulouse.svg",
+    "sha256": "b590b8153df9a245f30b8e7fd081cfd8f90e2fa39862fc26bcab6dc3c4a5d76d"
+  },
+  {
+    "slug": "troyes",
+    "name": "Troyes (ESTAC)",
+    "filename": "troyes.svg",
+    "sha256": "236e9d0ef77996ae64d7e1382023c7619c06885f74d82a9131def38a4fa4e237"
+  }
+]

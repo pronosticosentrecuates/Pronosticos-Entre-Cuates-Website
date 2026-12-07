@@ -336,6 +336,61 @@ const ARGENTINA_CLUB_LOGOS: Record<string, string> = {
   "Tigre": '/logos_equipos/liga-argentina/tigre.svg',
 }
 
+// Escudos del paquete proporcionado en public/logos_equipos/ligue-1.
+const LIGUE_1_CLUB_LOGOS: Record<string, string> = {
+  "Auxerre": '/logos_equipos/ligue-1/auxerre.svg',
+  "AJ Auxerre": '/logos_equipos/ligue-1/auxerre.svg',
+  "AS Monaco": '/logos_equipos/ligue-1/monaco.svg',
+  "Monaco": '/logos_equipos/ligue-1/monaco.svg',
+  "Mónaco": '/logos_equipos/ligue-1/monaco.svg',
+  "Angers": '/logos_equipos/ligue-1/angers.svg',
+  "Angers SCO": '/logos_equipos/ligue-1/angers.svg',
+  "Lorient": '/logos_equipos/ligue-1/lorient.svg',
+  "FC Lorient": '/logos_equipos/ligue-1/lorient.svg',
+  "Lille": '/logos_equipos/ligue-1/lille.svg',
+  "LOSC Lille": '/logos_equipos/ligue-1/lille.svg',
+  "Le Havre": '/logos_equipos/ligue-1/le-havre.svg',
+  "Le Havre AC": '/logos_equipos/ligue-1/le-havre.svg',
+  "Le Mans": '/logos_equipos/ligue-1/le-mans.svg',
+  "Le Mans FC": '/logos_equipos/ligue-1/le-mans.svg',
+  "Nice": '/logos_equipos/ligue-1/nice.svg',
+  "OGC Nice": '/logos_equipos/ligue-1/nice.svg',
+  "Niza": '/logos_equipos/ligue-1/nice.svg',
+  "Olympique Lyonnais": '/logos_equipos/ligue-1/lyon.svg',
+  "Olympique Lyonnais (Lyon)": '/logos_equipos/ligue-1/lyon.svg',
+  "Lyon": '/logos_equipos/ligue-1/lyon.svg',
+  "Olympique de Lyon": '/logos_equipos/ligue-1/lyon.svg',
+  "Olympique de Marseille": '/logos_equipos/ligue-1/marseille.svg',
+  "Olympique de Marseille (OM)": '/logos_equipos/ligue-1/marseille.svg',
+  "Marseille": '/logos_equipos/ligue-1/marseille.svg',
+  "Marsella": '/logos_equipos/ligue-1/marseille.svg',
+  "Olympique de Marsella": '/logos_equipos/ligue-1/marseille.svg',
+  "OM": '/logos_equipos/ligue-1/marseille.svg',
+  "Paris FC": '/logos_equipos/ligue-1/paris-fc.svg',
+  "Paris Saint-Germain": '/logos_equipos/ligue-1/paris-saint-germain.svg',
+  "Paris Saint-Germain (PSG)": '/logos_equipos/ligue-1/paris-saint-germain.svg',
+  "PSG": '/logos_equipos/ligue-1/paris-saint-germain.svg',
+  "Paris Saint Germain": '/logos_equipos/ligue-1/paris-saint-germain.svg',
+  "Lens": '/logos_equipos/ligue-1/lens.svg',
+  "RC Lens": '/logos_equipos/ligue-1/lens.svg',
+  "Strasbourg": '/logos_equipos/ligue-1/strasbourg.svg',
+  "RC Strasbourg Alsace": '/logos_equipos/ligue-1/strasbourg.svg',
+  "Estrasburgo": '/logos_equipos/ligue-1/strasbourg.svg',
+  "Brest": '/logos_equipos/ligue-1/brest.svg',
+  "Stade Brestois 29 (Brest)": '/logos_equipos/ligue-1/brest.svg',
+  "Stade Brestois": '/logos_equipos/ligue-1/brest.svg',
+  "Stade Brestois 29": '/logos_equipos/ligue-1/brest.svg',
+  "Rennes": '/logos_equipos/ligue-1/rennes.svg',
+  "Stade Rennais (Rennes)": '/logos_equipos/ligue-1/rennes.svg',
+  "Stade Rennais": '/logos_equipos/ligue-1/rennes.svg',
+  "Toulouse": '/logos_equipos/ligue-1/toulouse.svg',
+  "Toulouse FC": '/logos_equipos/ligue-1/toulouse.svg',
+  "Troyes": '/logos_equipos/ligue-1/troyes.svg',
+  "Troyes (ESTAC)": '/logos_equipos/ligue-1/troyes.svg',
+  "ESTAC": '/logos_equipos/ligue-1/troyes.svg',
+  "ESTAC Troyes": '/logos_equipos/ligue-1/troyes.svg',
+}
+
 const LIGA_MX_TEAM_DISPLAY_NAMES = [
   'América',
   'Atlas',
@@ -539,6 +594,27 @@ const ARGENTINA_TEAM_DISPLAY_NAMES = [
   "Vélez Sarsfield",
 ]
 
+const LIGUE_1_TEAM_DISPLAY_NAMES = [
+  "Angers",
+  "AS Monaco",
+  "Auxerre",
+  "Brest",
+  "Le Havre",
+  "Le Mans",
+  "Lens",
+  "Lille",
+  "Lorient",
+  "Nice",
+  "Olympique de Marseille",
+  "Olympique Lyonnais",
+  "Paris FC",
+  "Paris Saint-Germain",
+  "Rennes",
+  "Strasbourg",
+  "Toulouse",
+  "Troyes",
+]
+
 export const TEAM_LOGOS: Record<string, string> = {
   ...COUNTRY_LOGOS,
   ...CLUB_LOGOS,
@@ -549,6 +625,7 @@ export const TEAM_LOGOS: Record<string, string> = {
   ...BRASILEIRAO_CLUB_LOGOS,
   ...SERIE_A_CLUB_LOGOS,
   ...ARGENTINA_CLUB_LOGOS,
+  ...LIGUE_1_CLUB_LOGOS,
 }
 
 export function getTeamLogoSource(teamName: string) {
@@ -579,4 +656,5 @@ export const LALIGA_TEAM_NAMES = LALIGA_TEAM_DISPLAY_NAMES
 export const BRASILEIRAO_TEAM_NAMES = BRASILEIRAO_TEAM_DISPLAY_NAMES
 export const SERIE_A_TEAM_NAMES = SERIE_A_TEAM_DISPLAY_NAMES
 export const ARGENTINA_TEAM_NAMES = ARGENTINA_TEAM_DISPLAY_NAMES
+export const LIGUE_1_TEAM_NAMES = LIGUE_1_TEAM_DISPLAY_NAMES
 export const INTERNATIONAL_TEAM_NAMES = Object.keys(COUNTRY_LOGOS)
