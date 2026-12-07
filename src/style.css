@@ -835,7 +835,10 @@ body {
 
 /* Base clara para los escudos que pierden detalles en el tema oscuro. */
 img[src^="/logos_equipos/premier-league/"],
-img[src="/logos_equipos/brasileirao-serie-a/athletico-paranaense.svg"] {
+img[src="/logos_equipos/brasileirao-serie-a/athletico-paranaense.svg"],
+img[src="/logos_equipos/serie-a/juventus.svg"],
+img[src="/logos_equipos/serie-a/lecce.svg"],
+img[src="/logos_equipos/serie-a/sassuolo.svg"] {
   background-color: #fff;
   border-radius: 3px;
 }

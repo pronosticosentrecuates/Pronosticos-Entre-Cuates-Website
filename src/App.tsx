@@ -20,7 +20,7 @@ import {
   type Modalidad,
   type PickOption,
 } from './data'
-import { APP_CONFIG, BRASILEIRAO_TEAM_NAMES, EXPANSION_TEAM_NAMES, getTeamLogoSource, INTERNATIONAL_TEAM_NAMES, LALIGA_TEAM_NAMES, LIGA_MX_TEAM_NAMES, MLS_TEAM_NAMES, PREMIER_LEAGUE_TEAM_NAMES } from './config'
+import { APP_CONFIG, ARGENTINA_TEAM_NAMES, BRASILEIRAO_TEAM_NAMES, EXPANSION_TEAM_NAMES, getTeamLogoSource, INTERNATIONAL_TEAM_NAMES, LALIGA_TEAM_NAMES, LIGA_MX_TEAM_NAMES, MLS_TEAM_NAMES, PREMIER_LEAGUE_TEAM_NAMES, SERIE_A_TEAM_NAMES } from './config'
 import {
   deleteJornadaById,
   deleteMatchById,
@@ -76,7 +76,7 @@ type AdminDeleteConfirm = {
   name: string
 } | null
 
-type TeamCatalog = 'liga-mx' | 'expansion' | 'mls' | 'premier-league' | 'laliga' | 'brasileirao' | 'internacional'
+type TeamCatalog = 'liga-mx' | 'expansion' | 'mls' | 'premier-league' | 'laliga' | 'brasileirao' | 'serie-a' | 'liga-argentina' | 'internacional'
 
 type ImportedMatch = Omit<Match, 'id'> & {
   sourceId: string
@@ -455,6 +455,8 @@ function App() {
     'premier-league': PREMIER_LEAGUE_TEAM_NAMES,
     laliga: LALIGA_TEAM_NAMES,
     brasileirao: BRASILEIRAO_TEAM_NAMES,
+    'serie-a': SERIE_A_TEAM_NAMES,
+    'liga-argentina': ARGENTINA_TEAM_NAMES,
     internacional: INTERNATIONAL_TEAM_NAMES,
   }[teamCatalog]
   const filterTeams = (q: string) => {
@@ -475,6 +477,8 @@ function App() {
       { id: 'premier-league', badge: 'ENG', label: 'Premier League', detail: `${PREMIER_LEAGUE_TEAM_NAMES.length} equipos` },
       { id: 'laliga', badge: 'ESP', label: 'LaLiga', detail: `${LALIGA_TEAM_NAMES.length} equipos` },
       { id: 'brasileirao', badge: 'BR', label: 'Brasileirão Série A', detail: `${BRASILEIRAO_TEAM_NAMES.length} equipos` },
+      { id: 'serie-a', badge: 'ITA', label: 'Serie A · Italia', detail: `${SERIE_A_TEAM_NAMES.length} equipos` },
+      { id: 'liga-argentina', badge: 'ARG', label: 'Liga Argentina', detail: `${ARGENTINA_TEAM_NAMES.length} equipos` },
       { id: 'internacional', badge: 'INT', label: 'Internacional', detail: `${INTERNATIONAL_TEAM_NAMES.length} selecciones` },
     ]
     const activeCatalog = catalogOptions.find((option) => option.id === teamCatalog) ?? catalogOptions[0]

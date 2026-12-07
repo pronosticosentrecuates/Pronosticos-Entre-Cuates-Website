@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "atletico-platense",
+    "name": "Club Atlético Platense",
+    "filename": "platense.svg",
+    "sha256": "301d61ff0bb01f78b1a7ba42f4f3b7628b6183aa6a80aedb5ebee35014a0a9d8"
+  },
+  {
+    "slug": "defensa-y-justicia",
+    "name": "Defensa y Justicia",
+    "filename": "defensa-y-justicia.svg",
+    "sha256": "8d4a44830c16863617f71f561f11c23ae30fbb1bb6c81cf8ae107ed3bd41aac1"
+  },
+  {
+    "slug": "central-cordoba-se",
+    "name": "Central Córdoba (SE)",
+    "filename": "central-cordoba-se.svg",
+    "sha256": "5e2490cdbc844192a28c50bdb5525e219c9acba1e12340a782e6e566bdadc7c2"
+  },
+  {
+    "slug": "lanus",
+    "name": "Lanús",
+    "filename": "lanus.svg",
+    "sha256": "b9e5632e2f48d12ff371252e4060eac2e77b301b83bdaf46cc1bb512a12f3393"
+  },
+  {
+    "slug": "deportivo-riestra",
+    "name": "Deportivo Riestra",
+    "filename": "deportivo-riestra.svg",
+    "sha256": "4a2eec6806be127d680c7299838f45d7334d47811841a7fa4f9f82e4ce8bf2b5"
+  },
+  {
+    "slug": "talleres",
+    "name": "Talleres",
+    "filename": "talleres.svg",
+    "sha256": "3f84087919894cf3f58641a90f0594a9a2eb5ae342b53d60d03749a0aaa46033"
+  },
+  {
+    "slug": "boca-juniors",
+    "name": "Boca Juniors",
+    "filename": "boca-juniors.svg",
+    "sha256": "7feb139d3ccd87ad75c943dc00c79b2ffdb722d31aace24a297a619d65eefe7c"
+  },
+  {
+    "slug": "estudiantes-de-la-plata",
+    "name": "Estudiantes de La Plata",
+    "filename": "estudiantes-de-la-plata.svg",
+    "sha256": "6d0d56cf0670b0a95e8426c5c25fb94c45789c6041e98efd2e4db83da146f577"
+  },
+  {
+    "slug": "instituto-cordoba",
+    "name": "Instituto Córdoba",
+    "filename": "instituto-cordoba.svg",
+    "sha256": "1e7b3396ccda5fe1fb2e4383a2e91e272bc17cec6f9084849bf942783f217069"
+  },
+  {
+    "slug": "gimnasia-y-esgrima",
+    "name": "Gimnasia y Esgrima",
+    "filename": "gimnasia-mendoza.svg",
+    "sha256": "92e97ad6e68f41e3b1cc1d30d3eb93167f37340024be5ce3edbcfdcefa058a97"
+  },
+  {
+    "slug": "san-lorenzo",
+    "name": "San Lorenzo",
+    "filename": "san-lorenzo.svg",
+    "sha256": "7aee54737bb33d774c59c1dbe48f979d25fd1691d4222852d837bf44d828bdcb"
+  },
+  {
+    "slug": "independiente",
+    "name": "Independiente",
+    "filename": "independiente.svg",
+    "sha256": "e2997f6dde1788d107440b97c376e4300511824cbcdaee51550f00bb6dc656de"
+  },
+  {
+    "slug": "newells-old-boys",
+    "name": "Newell's Old Boys",
+    "filename": "newells-old-boys.svg",
+    "sha256": "83227e36ae972cb1d2fce155b7f4a868e9b14cb54baf163e583e7c1bcafe32f7"
+  },
+  {
+    "slug": "union",
+    "name": "Unión",
+    "filename": "union.svg",
+    "sha256": "17eed4e17895eb69bde7bdfd87dfa3ba03587b3341a0feb147b37e51a9d3d921"
+  },
+  {
+    "slug": "velez-sarsfield",
+    "name": "Vélez Sarsfield",
+    "filename": "velez-sarsfield.svg",
+    "sha256": "c289e71ec899e1b9e9c5a07fd2a2c7d678818f3afa63ec660e0c06df68472c9f"
+  },
+  {
+    "slug": "argentinos-juniors",
+    "name": "Argentinos Juniors",
+    "filename": "argentinos-juniors.svg",
+    "sha256": "f74392fb4042e8180c609b3e5f8009943f481038630b59022e49cf26113a59f0"
+  },
+  {
+    "slug": "aldosivi",
+    "name": "Aldosivi",
+    "filename": "aldosivi.svg",
+    "sha256": "903de50e5c2b64a24a64df1e05c890d681e6c5ae651ce840be144cbef06d7b78"
+  },
+  {
+    "slug": "atletico-tucuman",
+    "name": "Atlético Tucumán",
+    "filename": "atletico-tucuman.svg",
+    "sha256": "7545f93e2ba34a7aa0fed6f642013b5e6b72e96dc4504ad0fee8ea11cc553fd0"
+  },
+  {
+    "slug": "banfield",
+    "name": "Banfield",
+    "filename": "banfield.svg",
+    "sha256": "60f8b8331ca394252700b548d2baeef4d1f317043a4718148411a036664b9a3a"
+  },
+  {
+    "slug": "barracas-central",
+    "name": "Barracas Central",
+    "filename": "barracas-central.svg",
+    "sha256": "0475fcb2c4b4a5519768bb73e0b42aa9afccfebde9ccb6ccf6c8da8a4cf56a14"
+  },
+  {
+    "slug": "belgrano",
+    "name": "Belgrano",
+    "filename": "belgrano.svg",
+    "sha256": "8effdaf86dbab49553d0f00aa066c3136f7dec3065abe2025a111a4228fd2619"
+  },
+  {
+    "slug": "river-plate",
+    "name": "River Plate",
+    "filename": "river-plate.svg",
+    "sha256": "c57f9251a5ff5c93fde4991b66edd9b3c737d3eb6a92b86af28813c535f43a6d"
+  },
+  {
+    "slug": "gimnasia-y-esgrima-lp",
+    "name": "Gimnasia y Esgrima (LP)",
+    "filename": "gimnasia-la-plata.svg",
+    "sha256": "ace44300691726d6ed474b1aa59cf34ccb189356605ac14aa33346baf58aee07"
+  },
+  {
+    "slug": "estudiantes-de-rio-cuarto",
+    "name": "Estudiantes de Rio Cuarto",
+    "filename": "estudiantes-de-rio-cuarto.svg",
+    "sha256": "5a54db2c84556033ef75cc07f49f10082363a18d5d500761b610425a2f38c0e4"
+  },
+  {
+    "slug": "independiente-rivadavia",
+    "name": "Independiente Rivadavia",
+    "filename": "independiente-rivadavia.svg",
+    "sha256": "86a3423a6be670f8692c21df669b7dbf9c2f82189cbf7845eaed164c1cd7cc62"
+  },
+  {
+    "slug": "huracan",
+    "name": "Huracán",
+    "filename": "huracan.svg",
+    "sha256": "7d3949f8ca2900d9a65cd8acfe682ed52fc22bdf03bb8100b01b1bf12aaf50d9"
+  },
+  {
+    "slug": "racing-club",
+    "name": "Racing Club",
+    "filename": "racing-club.svg",
+    "sha256": "e1f714b42c9deb8217f25c89017fdd961f996c1ca6f7ebcb604b3fbe22bea327"
+  },
+  {
+    "slug": "rosario-central",
+    "name": "Rosario Central",
+    "filename": "rosario-central.svg",
+    "sha256": "9b99925fd8496531ae3afec898ffbeebe0f7c1b79171478c85f2f3325036043a"
+  },
+  {
+    "slug": "sarmiento",
+    "name": "Sarmiento",
+    "filename": "sarmiento.svg",
+    "sha256": "52fe8db08e018d92fdf71298d6595efca36751e50f8ef8c43c4e01603a49b7ef"
+  },
+  {
+    "slug": "tigre",
+    "name": "Tigre",
+    "filename": "tigre.svg",
+    "sha256": "b4e3d7003b760986fe8c76db06968a62872629f07fc2d97cd2e48989ea49e2dd"
+  }
+]

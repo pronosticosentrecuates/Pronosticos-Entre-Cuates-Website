@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "ac-milan",
+    "name": "AC Milan",
+    "filename": "ac-milan.svg",
+    "sha256": "218a57649cdb168ce78d64665bb61f021016e6a5d01038c6b12cc3a2be090fc4"
+  },
+  {
+    "slug": "ac-monza",
+    "name": "AC Monza",
+    "filename": "monza.svg",
+    "sha256": "12b9176bb1ecaa467c6535944f26c3fe26faac66267ab5a6a7fcf03311401be0"
+  },
+  {
+    "slug": "roma",
+    "name": "AS Roma",
+    "filename": "roma.svg",
+    "sha256": "990cd558461243e3d58dd7e4333fc46b70c444ba55dc4e8c69f676ce27c5326d"
+  },
+  {
+    "slug": "atalanta",
+    "name": "Atalanta",
+    "filename": "atalanta.svg",
+    "sha256": "00d5df9ab04fc584e2cf248a7bcd28cf36a221209edfc6e463dde16edcf30158"
+  },
+  {
+    "slug": "bologna",
+    "name": "Bologna",
+    "filename": "bologna.svg",
+    "sha256": "ee47fc17189b25622d8dd71ad53982f6a6f89477d83e37a26bcc0f2a1a1a5ce2"
+  },
+  {
+    "slug": "cagliari",
+    "name": "Cagliari",
+    "filename": "cagliari.svg",
+    "sha256": "5af460ba386bf409be43c51cca0d7d1b2d63113290a332e3f751f21d800e4d7d"
+  },
+  {
+    "slug": "como-1907",
+    "name": "Como 1907",
+    "filename": "como.svg",
+    "sha256": "bf441ddf03a7d83eb5ef3b9e67faee07bbdf7e71b32aa924c20098247b6da330"
+  },
+  {
+    "slug": "fiorentina",
+    "name": "Fiorentina",
+    "filename": "fiorentina.svg",
+    "sha256": "1d79fcbf9ebfb87e10888775bf3df59f5ac00f1473e7abe63b50312e61c4b577"
+  },
+  {
+    "slug": "frosinone-calcio",
+    "name": "Frosinone Calcio",
+    "filename": "frosinone.svg",
+    "sha256": "3e3f7c8235ee50af1b0fa4bce4b6ece5fbdd41976a487f67609f9900aaf2e9d3"
+  },
+  {
+    "slug": "genoa",
+    "name": "Genoa",
+    "filename": "genoa.svg",
+    "sha256": "210334796611b69e8d4cecdf385aecccfa99209f3bf4899d41808ad500f07d67"
+  },
+  {
+    "slug": "inter-milan",
+    "name": "Inter Milan",
+    "filename": "inter-milan.svg",
+    "sha256": "9193b18803f064c1b8bc5faf1a9804b41ebf3646e59225b2315a9d75a7c33c74"
+  },
+  {
+    "slug": "juventus",
+    "name": "Juventus",
+    "filename": "juventus.svg",
+    "sha256": "f06d911a8b8b51dcaedbc6dd4c705ab714f4ae9b22a34554354a7e27884d36e1"
+  },
+  {
+    "slug": "lazio",
+    "name": "Lazio",
+    "filename": "lazio.svg",
+    "sha256": "3e24bea98846639e0b8e82d4e4f6f8b0c6323df3f83ec1fd7224b8abcb40b7b3"
+  },
+  {
+    "slug": "lecce",
+    "name": "Lecce",
+    "filename": "lecce.svg",
+    "sha256": "6528e35c4c4d4189425942002b9a8268494be43dcda5fac832362071236a59a6"
+  },
+  {
+    "slug": "napoli",
+    "name": "Napoli",
+    "filename": "napoli.svg",
+    "sha256": "f4adf246a15570be9b98a0c1f8a61ac1b8831daeabd62e4f77ab8aa1bb0f68c8"
+  },
+  {
+    "slug": "parma",
+    "name": "Parma",
+    "filename": "parma.svg",
+    "sha256": "bcb017aa67c7fd8af3240453a3b440575945760acc5ed2b00a54873b501c1376"
+  },
+  {
+    "slug": "sassuolo",
+    "name": "Sassuolo",
+    "filename": "sassuolo.svg",
+    "sha256": "40dbf90ec98685e1dc3d1d71a0ffbbbfcd74534f9bb0a2b5b7b058d76b53738b"
+  },
+  {
+    "slug": "torino",
+    "name": "Torino",
+    "filename": "torino.svg",
+    "sha256": "3c7f3d7b62dc07700bf6be40849c1a475364add87e7ca11ac1df59038ce9b611"
+  },
+  {
+    "slug": "udinese",
+    "name": "Udinese",
+    "filename": "udinese.svg",
+    "sha256": "f27839c176ebd037909800f4ec1992939ea2fb4eb742280cf67b550e0f5ad11b"
+  },
+  {
+    "slug": "venezia-fc",
+    "name": "Venezia FC",
+    "filename": "venezia.svg",
+    "sha256": "284279306f2799fd3c9360d14eb6563771fa88b4b62b1325036dd8acce673722"
+  }
+]
