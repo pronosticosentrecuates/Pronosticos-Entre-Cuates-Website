@@ -414,6 +414,8 @@ function App() {
   const [newMatchTime, setNewMatchTime] = useState('')
   const [newMatchLeg, setNewMatchLeg] = useState<MatchLeg | ''>('')
   const [newMatchJornadaId, setNewMatchJornadaId] = useState('')
+  const [savingMatch, setSavingMatch] = useState(false)
+  const savingMatchRef = useRef(false)
   const [ligaMxSeason, setLigaMxSeason] = useState(LIGA_MX_DEFAULT_SEASON)
   const [ligaMxRound, setLigaMxRound] = useState('')
   const [ligaMxImportMatches, setLigaMxImportMatches] = useState<ImportedMatch[]>([])
@@ -1216,6 +1218,8 @@ function App() {
   }
 
   const addMatch = async () => {
+    if (savingMatchRef.current) return
+
     const local = newMatchLocal.trim()
     const visitante = newMatchVisitante.trim()
     const selectedJornadaId = Number(newMatchJornadaId)
@@ -1252,23 +1256,38 @@ function App() {
       visitanteScore: null,
     }
 
+    savingMatchRef.current = true
+    setSavingMatch(true)
     try {
       const createdMatch = await insertMatch(newMatch, selectedJornadaId)
+      const includeCreatedMatch = (current: Match[]) => [
+        ...current.filter((match) => match.id !== createdMatch.id),
+        createdMatch,
+      ].sort((first, second) => (
+        Number(second.jornadaId ?? 0) - Number(first.jornadaId ?? 0)
+        || Number(first.sortOrder ?? first.id) - Number(second.sortOrder ?? second.id)
+        || first.id - second.id
+      ))
+      setAdminMatches(includeCreatedMatch)
       if (createdMatch.jornadaId === jornada?.id) {
-        setMatches((curr) => [...curr, createdMatch])
+        setMatches(includeCreatedMatch)
       }
       setNewMatchLocal('')
       setNewMatchVisitante('')
       setNewMatchDate('')
       setNewMatchTime('')
       setNewMatchLeg('')
-      await refreshQuinielas()
       setShowAddMatchModal(false)
       const selectedJornada = openJornadas.find((item) => item.id === selectedJornadaId)
       setToast({ message: `Partido agregado a ${selectedJornada?.nombre ?? 'la jornada seleccionada'}.`, kind: 'success' })
+      // The write is confirmed; synchronize other data without blocking the form.
+      void refreshQuinielas().catch((error) => console.error('Error sincronizando datos tras agregar el partido:', error))
     } catch (error) {
       console.error(error)
       setToast({ message: error instanceof Error ? error.message : 'No se pudo agregar el partido.', kind: 'error' })
+    } finally {
+      savingMatchRef.current = false
+      setSavingMatch(false)
     }
   }
 
@@ -4000,7 +4019,7 @@ function App() {
                               </div>
                               <MatchLegField value={newMatchLeg} onChange={setNewMatchLeg} />
                               <div style={{ marginTop: 8 }}>
-                                <button className="ca-btn save" onClick={addMatch} type="button" data-custom-icon="true"><ButtonIcon name="agregar" /> Agregar partido</button>
+                                <button className="ca-btn save" onClick={addMatch} disabled={savingMatch} aria-busy={savingMatch} type="button" data-custom-icon="true"><ButtonIcon name="agregar" /> {savingMatch ? 'Guardando…' : 'Agregar partido'}</button>
                               </div>
                             </div>
                             
@@ -4451,7 +4470,7 @@ function App() {
                   </div>
                   <div className="admin-quiniela-actions">
                     <button className="act-btn cancel" onClick={() => setShowAddMatchModal(false)} type="button" data-custom-icon="true"><ButtonIcon name="cancelar" /> Cancelar</button>
-                    <button className="act-btn save" onClick={addMatch} type="button" data-custom-icon="true"><ButtonIcon name="agregar" /> Agregar partido</button>
+                    <button className="act-btn save" onClick={addMatch} disabled={savingMatch} aria-busy={savingMatch} type="button" data-custom-icon="true"><ButtonIcon name="agregar" /> {savingMatch ? 'Guardando…' : 'Agregar partido'}</button>
                   </div>
                 </div>
               </div>
