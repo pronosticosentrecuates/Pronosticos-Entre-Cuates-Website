@@ -5193,6 +5193,22 @@ select.rp-input option {
   grid-column: 1 / -1;
 }
 
+.match-schedule-lookup {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  margin: 8px 0;
+}
+
+.match-schedule-lookup > button {
+  justify-self: start;
+  white-space: normal;
+}
+
+.match-schedule-lookup .mode-hint {
+  margin: 0;
+}
+
 .jornada-modal-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }

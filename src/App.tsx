@@ -1,6 +1,7 @@
 import { createRefreshQueue } from './services/refreshQueue'
 import { ButtonIcon } from './ButtonIcon'
 import { MatchLegField } from './MatchLegField'
+import { MatchScheduleLookup } from './MatchScheduleLookup'
 import { MatchLegBadge } from './MatchLegBadge'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent, PointerEvent as ReactPointerEvent } from 'react'
@@ -4009,12 +4010,17 @@ function App() {
                                   ) : null}
                                 </div>
                               </div>
+                              <MatchScheduleLookup
+                                key={`${newMatchLocal}|${newMatchVisitante}`}
+                                home={newMatchLocal} away={newMatchVisitante} disabled={savingMatch}
+                                onSelect={({ date, time }) => { setNewMatchDate(date); setNewMatchTime(time) }}
+                              />
                               <div className="rp-field">
-                                <div className="rp-label">Fecha</div>
+                                <div className="rp-label">Fecha (Ciudad de México)</div>
                                 <input className="rp-input" type="date" value={newMatchDate} onChange={(e) => setNewMatchDate(e.target.value)} />
                               </div>
                               <div className="rp-field">
-                                <div className="rp-label">Hora</div>
+                                <div className="rp-label">Hora (Ciudad de México)</div>
                                 <input className="rp-input" type="time" value={newMatchTime} onChange={(e) => setNewMatchTime(e.target.value)} />
                               </div>
                               <MatchLegField value={newMatchLeg} onChange={setNewMatchLeg} />
@@ -4458,12 +4464,17 @@ function App() {
                         </div>
                       ) : null}
                     </label>
+                    <MatchScheduleLookup
+                      key={`${newMatchLocal}|${newMatchVisitante}`}
+                      home={newMatchLocal} away={newMatchVisitante} disabled={savingMatch}
+                      onSelect={({ date, time }) => { setNewMatchDate(date); setNewMatchTime(time) }}
+                    />
                     <label className="jornada-field">
-                      <span>Fecha</span>
+                      <span>Fecha (Ciudad de México)</span>
                       <input className="rp-input" type="date" value={newMatchDate} onChange={(event) => setNewMatchDate(event.target.value)} />
                     </label>
                     <label className="jornada-field">
-                      <span>Hora</span>
+                      <span>Hora (Ciudad de México)</span>
                       <input className="rp-input" type="time" value={newMatchTime} onChange={(event) => setNewMatchTime(event.target.value)} />
                     </label>
                     <MatchLegField value={newMatchLeg} onChange={setNewMatchLeg} />

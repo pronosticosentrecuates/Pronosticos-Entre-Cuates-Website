@@ -24,6 +24,13 @@ npm run dev
 
 ## Verificación
 
+Al agregar un partido, **Buscar fecha y hora** consulta TheSportsDB por local y visitante.
+Completa el formulario con el próximo encuentro disponible en horario de Ciudad de México
+(`America/Mexico_City`), o permite elegir si hay varios. No guarda automáticamente.
+Descarta encuentros pasados, terminados, aplazados o sin horario; la captura manual sigue disponible.
+La búsqueda usa `VITE_THESPORTSDB_KEY` (por defecto `123`). La cobertura y cantidad de resultados
+dependen del proveedor y del plan; consulta [los límites de TheSportsDB](https://www.thesportsdb.com/docs/api).
+
 Para habilitar la etiqueta opcional **Ida / Vuelta** al agregar o editar partidos,
 ejecuta `supabase/migrations/20261123000000_match_leg.sql` en el SQL Editor de Supabase.
 Los partidos existentes quedan sin especificar. El campo se muestra también en el
