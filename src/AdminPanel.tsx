@@ -1213,14 +1213,7 @@ export default function AdminPanel({
         .replace(/[^a-zA-Z0-9]+/g, '-')
         .replace(/^-+|-+$/g, '')
         .toLowerCase() || `jornada-${item.id}`
-      const pdfUrl = URL.createObjectURL(pdf.output('blob'))
-      const downloadLink = document.createElement('a')
-      downloadLink.href = pdfUrl
-      downloadLink.download = `pronosticos-${safeTitle}.pdf`
-      document.body.appendChild(downloadLink)
-      downloadLink.click()
-      downloadLink.remove()
-      window.setTimeout(() => URL.revokeObjectURL(pdfUrl), 30_000)
+      await pdf.save(`pronosticos-${safeTitle}.pdf`, { returnPromise: true })
       setToast({ message: `PDF de ${item.nombre} descargado.`, kind: 'success' })
     } catch (error) {
       console.error('No se pudo generar el PDF de la jornada.', error)
