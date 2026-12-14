@@ -1,6 +1,3 @@
-/* Import fuentes desde Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@400;500;600&display=swap');
-
 /* Variables globales de color y opacidades */
 :root {
   /* Color primario oscuro del fondo */
@@ -308,7 +305,7 @@ body {
 
 /* Hero principal con fondo de estadio y borde cian */
 .hero {
-  background: #0a1628 url('/encabezado-estadio.png') center 65% / cover no-repeat;
+  background: #0a1628 url('/estadio.webp') center 65% / cover no-repeat;
   border-bottom: 2px solid var(--cyan);
   padding: 28px var(--page-gutter) 20px;
   position: relative;
@@ -2286,6 +2283,7 @@ img[src="/logos_equipos/serie-a/sassuolo.svg"] {
   }
 
   .hero {
+    background-image: url('/estadio-movil.webp');
     padding: 22px var(--page-gutter) 18px;
   }
 
